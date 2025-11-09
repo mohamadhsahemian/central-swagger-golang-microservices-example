@@ -1,0 +1,26 @@
+{
+  "microservices": [
+    {
+      "name": "auth-go",
+      "base_url": "http://localhost:8081",
+      "swagger_path": "/swagger/doc.json",
+      "enabled": true
+    },
+    {
+      "name": "email-go",
+      "base_url": "http://localhost:8082",
+      "swagger_path": "/swagger/doc.json",
+      "enabled": true
+    },
+    {
+      "name": "profile-go",
+      "base_url": "http://localhost:8083",
+      "swagger_path": "/swagger/doc.json",
+      "enabled": true
+    }
+  ],
+  "server": {
+    "port": "8080",
+    "host": "0.0.0.0"
+  }
+}
